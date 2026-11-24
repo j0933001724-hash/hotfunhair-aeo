@@ -58,6 +58,7 @@ h3{font-size:1.05rem;margin:1.3em 0 .3em}
 .verify{display:inline-block;font-size:.72rem;font-weight:700;color:#8a4b00;background:#fff3d6;border:1px dashed #e0a43c;border-radius:6px;padding:0 6px;margin-left:4px;vertical-align:middle}
 .is-cosplay h2{border-left-color:var(--cos)} .is-medical h2{border-left-color:var(--med)}
 .checklist li,.steps li{margin:.4em 0}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
 table.compare{width:100%;border-collapse:collapse;font-size:.92rem;margin:12px 0;display:block;overflow-x:auto}
 .compare th,.compare td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top;min-width:110px}
 .compare thead th{background:#f2efe8}
